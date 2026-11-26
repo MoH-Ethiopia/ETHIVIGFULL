@@ -4,6 +4,11 @@ This repository contains the Ethiopian Ministry of Health customization of the H
 
 Click to visit the generated Implementation Guide after publication.
 
+CI Build: 
+* http://build.fhir.org/ig/MoH-Ethiopia/ETHIVIGFULL
+* http://MoH-Ethiopia.github.io/ETHIVIGFULL
+
+
 ## Pinned MoH data dictionary
 
 The current MoH HIV Program data dictionary is pinned at
